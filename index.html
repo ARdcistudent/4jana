@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Jana ❤️</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <div id="startScreen">
+        <h1>❤️ Happy Birthday Jana ❤️</h1>
+        <p>Ein kleines Geschenk wartet auf dich...</p>
+
+        <button id="startBtn">
+            🎁 Geburtstagspuzzle beginnen
+        </button>
+    </div>
+
+    <div id="gameContainer" class="hidden">
+
+        <div class="topBar">
+            <div id="progress">0 / 16 Teile richtig</div>
+
+            <button id="resetBtn">
+                🔄 Puzzle neu starten
+            </button>
+        </div>
+
+        <div id="puzzle"></div>
+
+    </div>
+
+    <div id="successMessage" class="hidden">
+        <h1>❤️ Happy Birthday Jana ❤️</h1>
+
+        <p>
+            Seit fast 21 Jahren gehen wir gemeinsam durchs Leben.<br><br>
+
+            Danke für all die schönen Erinnerungen.<br>
+            Danke, dass es dich gibt.<br><br>
+
+            Ich liebe dich ❤️
+        </p>
+    </div>
+
+    <div id="heartsContainer"></div>
+
+    <audio id="music" loop>
+        <source src="assets/song.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>
